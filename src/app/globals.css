@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  --background: #EDF2F7;
+  --foreground: #1E293B;
+}
+
+body {
+  background-color: #EDF2F7;
+  color: #1E293B;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.box {
+  left: -107px;
+  transform: rotate(-25deg);
+  height: 210px;
+}
+
+/* Custom patterned bar chart styles matching the mockup precisely */
+.bg-stripes-pattern {
+  background-image: repeating-linear-gradient(-45deg,
+      rgba(255, 255, 255, 0.55),
+      rgba(255, 255, 255, 0.55) 3.5px,
+      transparent 3.5px,
+      transparent 7px);
+}
+
+.sidebar-background-color {
+  background-image: linear-gradient(45deg, white, azure);
+  border-radius: 15px;
+}
+
+.active-outline {
+  outline: 2px solid white;
+  outline-offset: -4px;
+}
+
+.bg-dots-pattern {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.75) 1.5px, transparent 1.5px);
+  background-size: 6px 6px;
+}
+
+.bg-dark-stripes {
+  background-image: repeating-linear-gradient(-45deg,
+      rgba(30, 27, 75, 0.22),
+      rgba(30, 27, 75, 0.22) 3px,
+      transparent 3px,
+      transparent 6.5px);
+}
+
+.bg-purple-stripes {
+  background-image: repeating-linear-gradient(-45deg,
+      rgba(88, 28, 135, 0.3),
+      rgba(88, 28, 135, 0.3) 3px,
+      transparent 3px,
+      transparent 6.5px);
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.6);
+}
